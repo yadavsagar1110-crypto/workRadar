@@ -1,0 +1,288 @@
+/* WorkRadar Design Tokens — Daylight Executive (Light) & Midnight Radar (Dark) */
+
+:root {
+  /* Fonts */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Surfaces (Light default) */
+  --bg-canvas: #F6F7F9;
+  --bg-sidebar: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-surface-subtle: #F9FAFB;
+  --bg-surface-hover: #F3F4F6;
+  --bg-surface-active: #EEF2FF;
+  --bg-topbar: rgba(255, 255, 255, 0.86);
+  --bg-overlay: rgba(15, 23, 42, 0.36);
+
+  /* Borders */
+  --border-subtle: #EAECF0;
+  --border-default: #E2E6EC;
+  --border-strong: #CBD2DC;
+  --border-focus: #4F46E5;
+
+  /* Ink */
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-tertiary: #64748B;
+  --text-muted: #94A3B8;
+  --text-inverse: #FFFFFF;
+
+  /* Brand / AI Radar */
+  --brand-50: #EEF2FF;
+  --brand-100: #E0E7FF;
+  --brand-500: #6366F1;
+  --brand-600: #4F46E5;
+  --brand-700: #4338CA;
+  --brand-text: #3730A3;
+
+  /* Semantic Status */
+  --critical-bg: #FEF2F2;
+  --critical-border: #FECACA;
+  --critical-text: #B91C1C;
+  --critical-dot: #DC2626;
+
+  --warning-bg: #FFFBEB;
+  --warning-border: #FDE68A;
+  --warning-text: #B45309;
+  --warning-dot: #D97706;
+
+  --success-bg: #ECFDF5;
+  --success-border: #A7F3D0;
+  --success-text: #047857;
+  --success-dot: #059669;
+
+  --info-bg: #EFF6FF;
+  --info-border: #BFDBFE;
+  --info-text: #1D4ED8;
+  --info-dot: #2563EB;
+
+  --neutral-bg: #F1F5F9;
+  --neutral-border: #E2E8F0;
+  --neutral-text: #475569;
+
+  /* Source Brand Colors */
+  --slack-bg: #F7EDF8;
+  --slack-text: #611F69;
+  --slack-dot: #7C2D84;
+
+  --jira-bg: #EBF3FF;
+  --jira-text: #0052CC;
+  --jira-dot: #2684FF;
+
+  --github-bg: #F1F5F9;
+  --github-text: #1F2328;
+  --github-dot: #334155;
+
+  --email-bg: #FEF3F2;
+  --email-text: #C2410C;
+  --email-dot: #EA580C;
+
+  /* AI Brief Gradient */
+  --brief-bg: linear-gradient(135deg, #FFFFFF 0%, #F5F7FF 60%, #EEF2FF 100%);
+  --brief-border: #DDE3FA;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.07), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.14), 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-focus: 0 0 0 3px rgba(79, 70, 229, 0.16);
+
+  /* Radii */
+  --radius-xs: 5px;
+  --radius-sm: 8px;
+  --radius-md: 11px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Layout metrics */
+  --sidebar-width: 244px;
+  --topbar-height: 60px;
+  --drawer-width: 490px;
+
+  /* Transitions */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+  --duration-slow: 320ms;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #0B0F17;
+  --bg-sidebar: #0F141F;
+  --bg-surface: #131926;
+  --bg-surface-subtle: #182030;
+  --bg-surface-hover: #1E283B;
+  --bg-surface-active: rgba(99, 102, 241, 0.16);
+  --bg-topbar: rgba(15, 20, 31, 0.85);
+  --bg-overlay: rgba(2, 6, 23, 0.65);
+
+  --border-subtle: #1E2636;
+  --border-default: #263042;
+  --border-strong: #374359;
+  --border-focus: #818CF8;
+
+  --text-primary: #F1F5F9;
+  --text-secondary: #CBD5E1;
+  --text-tertiary: #94A3B8;
+  --text-muted: #64748B;
+  --text-inverse: #0F172A;
+
+  --brand-50: rgba(99, 102, 241, 0.15);
+  --brand-100: rgba(99, 102, 241, 0.25);
+  --brand-500: #818CF8;
+  --brand-600: #6366F1;
+  --brand-700: #4F46E5;
+  --brand-text: #C7D2FE;
+
+  --critical-bg: rgba(220, 38, 38, 0.14);
+  --critical-border: rgba(248, 113, 113, 0.30);
+  --critical-text: #FCA5A5;
+  --critical-dot: #F87171;
+
+  --warning-bg: rgba(217, 119, 6, 0.14);
+  --warning-border: rgba(251, 191, 36, 0.30);
+  --warning-text: #FCD34D;
+  --warning-dot: #FBBF24;
+
+  --success-bg: rgba(5, 150, 105, 0.14);
+  --success-border: rgba(52, 211, 153, 0.28);
+  --success-text: #6EE7B7;
+  --success-dot: #34D399;
+
+  --info-bg: rgba(37, 99, 235, 0.15);
+  --info-border: rgba(96, 165, 250, 0.28);
+  --info-text: #93C5FD;
+  --info-dot: #60A5FA;
+
+  --neutral-bg: rgba(148, 163, 184, 0.12);
+  --neutral-border: rgba(148, 163, 184, 0.22);
+  --neutral-text: #CBD5E1;
+
+  --slack-bg: rgba(192, 132, 252, 0.14);
+  --slack-text: #E9D5FF;
+  --slack-dot: #C084FC;
+
+  --jira-bg: rgba(59, 130, 246, 0.15);
+  --jira-text: #93C5FD;
+  --jira-dot: #60A5FA;
+
+  --github-bg: rgba(148, 163, 184, 0.15);
+  --github-text: #E2E8F0;
+  --github-dot: #94A3B8;
+
+  --email-bg: rgba(251, 146, 60, 0.15);
+  --email-text: #FDBA74;
+  --email-dot: #FB923C;
+
+  --brief-bg: linear-gradient(135deg, #131926 0%, #161F36 58%, #1C2344 100%);
+  --brief-border: rgba(129, 140, 248, 0.28);
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.30);
+  --shadow-md: 0 10px 26px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.55);
+  --shadow-focus: 0 0 0 3px rgba(129, 140, 248, 0.26);
+}
+
+/* Base Reset */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, p {
+  margin: 0;
+}
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.muted {
+  color: var(--text-tertiary);
+}
+
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
